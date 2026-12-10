@@ -54,6 +54,7 @@ references/
   glossary.md                  53 条术语（定义 / 为什么重要 / 常见误用）
   cheatsheet.md                决策规则速查
   overview.md                  整书骨架
+SOURCE.md                      蒸馏流水线说明（切分 / 归类 / 验证 / 编译全过程）
 ```
 
 **能力域覆盖：**
@@ -87,9 +88,13 @@ references/
 
 ## 来源与致谢
 
-内容来自 B 站 UP 主**审计三三**的 372 条公开视频。本仓库是对其公开内容的**结构化整理与工程化封装**，所有观点归属原作者；引文标注了具体视频 BV 号以便对照原片。
+内容来自 B 站 UP 主**[审计三三](https://space.bilibili.com/27219987/)**（mid 27219987）的 372 条公开视频，总时长 4,421 分钟。
 
-Skills 由 [cangjie-skill](https://github.com/9host-bot)（女娲蒸馏流程的工程实现）编译产出。
+本仓库是对其公开内容的**结构化整理与工程化封装**，所有观点归属原作者；引文标注了具体视频 BV 号与时间点，可对照原片核对。
+
+- UP 主主页：https://space.bilibili.com/27219987/
+- 蒸馏流水线：[SOURCE.md](SOURCE.md)（372 条视频如何切分、归类、验证、编译）
+- 编译工具：[cangjie-skill](https://github.com/9host-bot) v2.5.0（RIA-TV++ 方法论）
 
 ## License
 
